@@ -165,6 +165,7 @@ print("\nEncoded Dataset Saved Successfully!")
 
 
 ## RESULT:
+      
       Thus the program to implement the linear regression using gradient descent is written and verified using Python programming.
 
        
